@@ -2,4 +2,4 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|
 |----|------|-------|
-|2019-06-27|[Kotlin vs Scala](https://github.com/ModaOperandi/agora/pull/17)|1.<br>2.<br>3.<br>4.<br>5.|
+|2019-06-27 14:30:00 EDT|[Kotlin vs Scala](https://github.com/ModaOperandi/agora/pull/17)|1.<br>2.<br>3.<br>4.<br>5.|
