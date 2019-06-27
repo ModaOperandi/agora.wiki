@@ -2,4 +2,4 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|
 |----|------|-------|
-|2019-06-27 14:30:00 EDT|[Kotlin vs Scala](https://github.com/ModaOperandi/agora/pull/17)<br>Please come having read the PR and watched the referenced videos.|1. [Chase Zimmerman](https://github.com/chasezimmy) <br>2. [Barry O'Neill](https://github.com/barryoneill)<br>3. [Chris Elvart](https://github.com/celvart)<br>4.<br>5.|
+|2019-06-27 16:30:00 EDT|[Kotlin vs Scala](https://github.com/ModaOperandi/agora/pull/17)<br>Please come having read the PR and watched the referenced videos.|1. [Chase Zimmerman](https://github.com/chasezimmy) <br>2. [Barry O'Neill](https://github.com/barryoneill)<br>3. [Chris Elvart](https://github.com/celvart)<br>4.<br>5.|
