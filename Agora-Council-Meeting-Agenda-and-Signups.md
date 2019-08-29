@@ -3,6 +3,7 @@ Please add a link to your Github username if you would like to attend a given Co
 |Date|Agenda|Signups|
 |----|------|-------|
 |2019-09-12 10:30:00 EDT|[AuthN / AuthZ](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>|
+|2019-09-05 10:30:00 EDT|Close [Engineering Manifesto](https://github.com/ModaOperandi/agora/pull/30)|1. <br>2.<br>3.<br>4.<br>5.<br>|
 |2019-08-29 10:30:00 EDT|[AuthN / AuthZ](https://github.com/ModaOperandi/agora/issues/18)<br>[Engineering Manifesto](https://github.com/ModaOperandi/agora/pull/30)|1. <br>2.<br>3.<br>4.<br>5.<br>|
 |2019-08-22 10:30:00 EDT|Finalize [HTTP Framework](https://github.com/ModaOperandi/agora/pull/27)<br>Finalize [React](https://github.com/ModaOperandi/agora/pull/26)|1. [Zach Levine](https://github.com/3ZsForInsomnia)<br>2. [Damon Zucconi](https://github.com/dzucconi)<br>3. [Chase Zimmerman](https://github.com/chasezimmy)<br>4.<br>5.<br>|
 |2019-08-15 10:30:00 EDT|Skipped||
