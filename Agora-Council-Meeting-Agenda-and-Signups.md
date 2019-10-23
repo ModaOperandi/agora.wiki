@@ -2,6 +2,7 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|
 |----|------|-------|
+|2019-10-25 10:00:00 EDT|[Recommendations API](https://docs.google.com/document/d/1QWlJIYfXM6e_F2b3SP6x3WoxfN32DWhElbYozfbBuYc/edit?usp=sharing)|1. <br>2.<br>3.<br>4.<br>5.<br>|
 |2019-10-10 10:30:00 EDT|[AuthN / AuthZ](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>|
 |2019-10-03 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>|
 |2019-09-19 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)<br>[JsonAPI](https://github.com/ModaOperandi/agora/issues/34)|1. <br>2.<br>3.<br>4.<br>5.<br>|
