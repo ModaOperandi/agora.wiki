@@ -1,18 +1,19 @@
 Please add a link to your Github username if you would like to attend a given Council meeting. Up to 5 additional attendees per meeting.
 
-|Date|Agenda|Signups|
-|----|------|-------|
-|2019-11-01 10:00:00 EDT|[HTTP Client](https://github.com/ModaOperandi/agora/pull/40)<br>[Email Gateway architecture](https://drive.google.com/open?id=1B336It7YiI9Kv-srQorqOBz6u8gYxXe8hJuw_FSnlc8)|1. [Sanchita Majumdar](sancheetah)<br>2.<br>3.<br>4.<br>5.<br>|
-|2019-10-25 10:00:00 EDT|[Recommendations API](https://docs.google.com/document/d/1QWlJIYfXM6e_F2b3SP6x3WoxfN32DWhElbYozfbBuYc/edit?usp=sharing)|1. <br>2.<br>3.<br>4.<br>5.<br>|
-|2019-10-10 10:30:00 EDT|[AuthN / AuthZ](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>|
-|2019-10-03 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>|
-|2019-09-19 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)<br>[JsonAPI](https://github.com/ModaOperandi/agora/issues/34)|1. <br>2.<br>3.<br>4.<br>5.<br>|
-|2019-09-12 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>|
-|2019-09-05 10:30:00 EDT|Close [Engineering Manifesto](https://github.com/ModaOperandi/agora/pull/30)|1. <br>2.<br>3.<br>4.<br>5.<br>|
+|Date|Agenda|Signups|Organizer|
+|----|------|-------|---------|
+|2020-02-06 10:00:00 EST|[Proposed format change + new members](https://github.com/ModaOperandi/agora/pull/42)|1. <br>2.<br>3.<br>4.<br>5.<br>|[Ryan Martin](https://github.com/rlmartin)
+|2019-11-01 10:00:00 EDT|[HTTP Client](https://github.com/ModaOperandi/agora/pull/40)<br>[Email Gateway architecture](https://drive.google.com/open?id=1B336It7YiI9Kv-srQorqOBz6u8gYxXe8hJuw_FSnlc8)|1. [Sanchita Majumdar](sancheetah)<br>2.<br>3.<br>4.<br>5.<br>||
+|2019-10-25 10:00:00 EDT|[Recommendations API](https://docs.google.com/document/d/1QWlJIYfXM6e_F2b3SP6x3WoxfN32DWhElbYozfbBuYc/edit?usp=sharing)|1. <br>2.<br>3.<br>4.<br>5.<br>||
+|2019-10-10 10:30:00 EDT|[AuthN / AuthZ](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>||
+|2019-10-03 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>||
+|2019-09-19 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)<br>[JsonAPI](https://github.com/ModaOperandi/agora/issues/34)|1. <br>2.<br>3.<br>4.<br>5.<br>||
+|2019-09-12 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>||
+|2019-09-05 10:30:00 EDT|Close [Engineering Manifesto](https://github.com/ModaOperandi/agora/pull/30)|1. <br>2.<br>3.<br>4.<br>5.<br>||
 |2019-08-29 10:30:00 EDT|[AuthN / AuthZ](https://github.com/ModaOperandi/agora/issues/18)<br>[Engineering Manifesto](https://github.com/ModaOperandi/agora/pull/30)|1. <br>2.<br>3.<br>4.<br>5.<br>|
-|2019-08-22 10:30:00 EDT|Finalize [HTTP Framework](https://github.com/ModaOperandi/agora/pull/27)<br>Finalize [React](https://github.com/ModaOperandi/agora/pull/26)|1. [Zach Levine](https://github.com/3ZsForInsomnia)<br>2. [Damon Zucconi](https://github.com/dzucconi)<br>3. [Chase Zimmerman](https://github.com/chasezimmy)<br>4.<br>5.<br>|
-|2019-08-15 10:30:00 EDT|Skipped||
+|2019-08-22 10:30:00 EDT|Finalize [HTTP Framework](https://github.com/ModaOperandi/agora/pull/27)<br>Finalize [React](https://github.com/ModaOperandi/agora/pull/26)|1. [Zach Levine](https://github.com/3ZsForInsomnia)<br>2. [Damon Zucconi](https://github.com/dzucconi)<br>3. [Chase Zimmerman](https://github.com/chasezimmy)<br>4.<br>5.<br>||
+|2019-08-15 10:30:00 EDT|Skipped|||
 |2019-08-08 14:30:00 EDT|Play Framework<br>Please come having read the PR once link is added|1. [Chase Zimmerman](https://github.com/chasezimmy) <br>2. [Tony Ortega](https://github.com/tonyortega-1) <br>3.<br>4.<br>5.<br>|
-|2019-07-25 14:30:00 EDT|Artifactory<br>Please come having read the PR once link is added|1. <br>2.<br>3.<br>4.<br>5.<br>|
-|2019-07-18 14:30:00 EDT|[Terraform](https://github.com/ModaOperandi/agora/pull/7)<br>Please come having read the PR|1. [Barry O'Neill](https://github.com/barryoneill)<br>2.<br>3.<br>4.<br>5.<br>|
-|2019-06-27 16:30:00 EDT|[Kotlin vs Scala](https://github.com/ModaOperandi/agora/pull/17)<br>Please come having read the PR and watched the referenced videos.|1. [Chase Zimmerman](https://github.com/chasezimmy) <br>2. [Barry O'Neill](https://github.com/barryoneill)<br>3. [Chris Elvart](https://github.com/celvart)<br>4.<br>5.|
+|2019-07-25 14:30:00 EDT|Artifactory<br>Please come having read the PR once link is added|1. <br>2.<br>3.<br>4.<br>5.<br>||
+|2019-07-18 14:30:00 EDT|[Terraform](https://github.com/ModaOperandi/agora/pull/7)<br>Please come having read the PR|1. [Barry O'Neill](https://github.com/barryoneill)<br>2.<br>3.<br>4.<br>5.<br>||
+|2019-06-27 16:30:00 EDT|[Kotlin vs Scala](https://github.com/ModaOperandi/agora/pull/17)<br>Please come having read the PR and watched the referenced videos.|1. [Chase Zimmerman](https://github.com/chasezimmy) <br>2. [Barry O'Neill](https://github.com/barryoneill)<br>3. [Chris Elvart](https://github.com/celvart)<br>4.<br>5.||
