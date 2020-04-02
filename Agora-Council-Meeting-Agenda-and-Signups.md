@@ -2,11 +2,11 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
-|2020-04-02 11:30:00 EST|[Binlog readers](https://github.com/ModaOperandi/agora/pull/47)|1. Barry<br>2.<br>3.<br>4.<br>5.<br>|[Ruxy](https://github.com/ruxy)
+|2020-04-02 11:30:00 EST|[Binlog readers](https://github.com/ModaOperandi/agora/pull/47)|1. Barry<br>2. Wayne F. Kaskie, Sr. <br>3.<br>4.<br>5.<br>|[Ruxy](https://github.com/ruxy)
 |2020-02-20 10:00:00 EST|TBD|1. <br>2.<br>3.<br>4.<br>5.<br>|[Mike Chimirev](https://github.com/mchimirev) & [Jon Kowalski](https://github.com/figgybit)
 |2020-02-06 10:00:00 EST|[Proposed format change + new members](https://github.com/ModaOperandi/agora/pull/42)|1. <br>2.<br>3.<br>4.<br>5.<br>|[Ryan Martin](https://github.com/rlmartin)
 |2019-11-01 10:00:00 EDT|[HTTP Client](https://github.com/ModaOperandi/agora/pull/40)<br>[Email Gateway architecture](https://drive.google.com/open?id=1B336It7YiI9Kv-srQorqOBz6u8gYxXe8hJuw_FSnlc8)|1. [Sanchita Majumdar](sancheetah)<br>2.<br>3.<br>4.<br>5.<br>||
-|2019-10-25 10:00:00 EDT|[Recommendations API](https://docs.google.com/document/d/1QWlJIYfXM6e_F2b3SP6x3WoxfN32DWhElbYozfbBuYc/edit?usp=sharing)|1. Wayne F. Kaskie, Sr. <br>2.<br>3.<br>4.<br>5.<br>||
+|2019-10-25 10:00:00 EDT|[Recommendations API](https://docs.google.com/document/d/1QWlJIYfXM6e_F2b3SP6x3WoxfN32DWhElbYozfbBuYc/edit?usp=sharing)|1.<br>2.<br>3.<br>4.<br>5.<br>||
 |2019-10-10 10:30:00 EDT|[AuthN / AuthZ](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>||
 |2019-10-03 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)|1. <br>2.<br>3.<br>4.<br>5.<br>||
 |2019-09-19 10:30:00 EDT|[~~AuthN / AuthZ~~](https://github.com/ModaOperandi/agora/issues/18)<br>[JsonAPI](https://github.com/ModaOperandi/agora/issues/34)|1. <br>2.<br>3.<br>4.<br>5.<br>||
