@@ -1,4 +1,4 @@
-Please add a link to your Github username if you would like to attend a given Council meeting. Up to 5 additional attendees per meeting.
+Please add a link to your Github username if you would like to attend a given Council meeting. Up to 5 additional attendees per meeting. Please join [zoom meeting](https://modaoperandi.zoom.us/j/748333154)
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
