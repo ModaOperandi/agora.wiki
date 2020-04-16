@@ -2,7 +2,8 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
-|2020-04-16 10:30:00 EST|[Approaches for queues: Akka/fs2](TBD Vlad)<br>[Oauth](TBD Colin)|1. Wayne F. Kaskie, Sr. <br>2.Matan Kassif <br>3. <br>4. <br>5. <br>6.<br>|[Ruxy](https://github.com/ruxy)
+|2020-04-16 10:30:00 EST|[Approaches for queues: Akka/fs2](TBD Vlad)|1. <br>2.<br>3. <br>4. <br>5. <br>6.<br>|[Ruxy](https://github.com/ruxy)
+|2020-04-16 10:30:00 EST|[Oauth](TBD Colin)|1. Wayne F. Kaskie, Sr. <br>2.Matan Kassif <br>3. <br>4. <br>5. <br>6.<br>|[Ruxy](https://github.com/ruxy)
 |2020-04-09 10:30:00 EST|[Binlog readers continued](https://github.com/ModaOperandi/agora/pull/47)|1. <br>2. Wayne F. Kaskie, Sr. <br>3. Jack Farzan <br>4. [Patka](https://github.com/ppatt)<br>5. Sanchita<br>6.<br>|[Ruxy](https://github.com/ruxy)
 |2020-04-02 11:30:00 EST|[Binlog readers](https://github.com/ModaOperandi/agora/pull/47)|1. Barry<br>2. Wayne F. Kaskie, Sr. <br>3. Jack Farzan <br>4. [Patka](https://github.com/ppatt)<br>5. Sanchita<br>6.<br>|[Ruxy](https://github.com/ruxy)
 |2020-02-20 10:00:00 EST|TBD|1. <br>2.<br>3.<br>4.<br>5.<br>|[Mike Chimirev](https://github.com/mchimirev) & [Jon Kowalski](https://github.com/figgybit)
