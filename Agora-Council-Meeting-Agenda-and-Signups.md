@@ -2,6 +2,7 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
+|2020-05-14 10:30:00 EST|[Issue #11 Centralized infra repo vs infra embedded with services](PR TBD)|1. <br>2.<br>3. <br>4. <br>5. <br>6.<br>|[Colin](https://github.com/upperbounds)
 |2020-04-23 10:30:00 EST|[Queue-based services](https://github.com/ModaOperandi/agora/pull/48)|1. <br>2.<br>3. <br>4. <br>5. <br>6.<br>|[Ruxy](https://github.com/ruxy)
 |2020-04-16 10:30:00 EST|[Oauth](https://github.com/ModaOperandi/agora/pull/36)|1. Wayne F. Kaskie, Sr. <br>2.Matan Kassif <br>3. Tin Khine<br>4. <br>5. <br>6.<br>|[Ruxy](https://github.com/ruxy)
 |2020-04-09 10:30:00 EST|[Binlog readers continued](https://github.com/ModaOperandi/agora/pull/47)|1. <br>2. Wayne F. Kaskie, Sr. <br>3. Jack Farzan <br>4. [Patka](https://github.com/ppatt)<br>5. Sanchita<br>6.<br>|[Ruxy](https://github.com/ruxy)
