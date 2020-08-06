@@ -4,7 +4,7 @@ Please add a link to your Github username if you would like to attend a given Co
 |----|------|-------|---------|
 |2020-08-20 11:30:00 EST|1.[Issue #10](https://github.com/ModaOperandi/agora/issues/10): GraphQL |1. <br>2. | [Ryan](https://github.com/rlmartin)
 |2020-08-13 11:30:00 EST|1.[Issue #55](https://github.com/ModaOperandi/agora/issues/55): API gateway/service mesh |1. <br>2. | [Ryan](https://github.com/rlmartin)
-|2020-08-06 11:30:00 EST|1.[Issue #10](https://github.com/ModaOperandi/agora/issues/10): GraphQL |1. <br>2. | [Ryan](https://github.com/rlmartin)
+|2020-08-06 11:30:00 EST|1.[Issue #53](https://github.com/ModaOperandi/agora/issues/53): Can/should we simplify the stack/platform?|1. <br>2. | [Ryan](https://github.com/rlmartin)
 |2020-07-30 11:30:00 EST|1.[Issue #53](https://github.com/ModaOperandi/agora/issues/53): Can/should we simplify the stack/platform?<br>~2.[Issue #55](https://github.com/ModaOperandi/agora/issues/55): API gateway for all microservices?~ |1. <br>2. | [Ryan](https://github.com/rlmartin)
 |2020-05-21 10:30:00 EST|1.[Issue #11](https://github.com/ModaOperandi/agora/issues/11) Centralized infra repo vs infra embedded with services (cont'd)<br>2. Deciding a topic for the following week|1. <br>2. | [Colin](https://github.com/upperbounds)
 |2020-05-14 10:30:00 EST|[Issue #11](https://github.com/ModaOperandi/agora/issues/11) Centralized infra repo vs infra embedded with services|1. [Chris Elliott](https://github.com/celliott) <br>2. [Jack Farzan](https://github.com/jackfarzan) <br>3. <br>4. <br>5. <br>6.<br>|[Colin](https://github.com/upperbounds)
