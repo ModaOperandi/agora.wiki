@@ -2,8 +2,9 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
+|2020-09-04 11:30:00 EST|1.[Issue #10](https://github.com/ModaOperandi/agora/issues/10): GraphQL |1. <br>2. | [Ryan](https://github.com/rlmartin)
 |2020-08-27 11:30:00 EST|1.[Issue #55](https://github.com/ModaOperandi/agora/issues/55): API gateway/service mesh |1. <br>2. | [Ryan](https://github.com/rlmartin)
-|2020-08-20 11:30:00 EST|1.[Issue #10](https://github.com/ModaOperandi/agora/issues/10): GraphQL |1. <br>2. | [Ryan](https://github.com/rlmartin)
+|2020-08-20 11:30:00 EST|1.[Issue #10](https://github.com/ModaOperandi/agora/issues/10): ~GraphQL~ |1. <br>2. | [Ryan](https://github.com/rlmartin)
 |2020-08-13 11:30:00 EST|~1.[Issue #55](https://github.com/ModaOperandi/agora/issues/55): API gateway/service mesh~ |1. <br>2. | [Ryan](https://github.com/rlmartin)
 |2020-08-06 11:30:00 EST|1.[Issue #53](https://github.com/ModaOperandi/agora/issues/53): Can/should we simplify the stack/platform?|1. <br>2. | [Ryan](https://github.com/rlmartin)
 |2020-07-30 11:30:00 EST|1.[Issue #53](https://github.com/ModaOperandi/agora/issues/53): Can/should we simplify the stack/platform?<br>~2.[Issue #55](https://github.com/ModaOperandi/agora/issues/55): API gateway for all microservices?~ |1. <br>2. | [Ryan](https://github.com/rlmartin)
