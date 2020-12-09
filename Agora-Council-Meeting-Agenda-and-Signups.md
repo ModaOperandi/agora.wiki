@@ -2,7 +2,7 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
-|2020-12-10 11:30:00 EST|1. User-api Reorg <br>2. | [Ruxy](https://github.com/ruxy)
+|2020-12-10 11:30:00 EST|1. User-api Reorg |1. Liana <br>2. | [Ruxy](https://github.com/ruxy)
 |2020-10-07 11:30:00 EST|1.[Issue #60](https://github.com/ModaOperandi/agora/issues/60): Revisit image resizing reqs to evaluate opportunity to consolidate <br/>2. [Issue #61](https://github.com/ModaOperandi/agora/issues/61) Logging flow |1. <br>2. | [Ruxy](https://github.com/ruxy)
 |2020-10-01 09:30:00 EST|1.[Issue #60](https://github.com/ModaOperandi/agora/issues/60): Revisit image resizing reqs to evaluate opportunity to consolidate <br/>2. Fraud proposal <br/>3. [Issue #61](https://github.com/ModaOperandi/agora/issues/61) Logging flow |1. <br>2. | [Ruxy](https://github.com/ruxy)
 |2020-09-04 09:30:00 EST|1.[Issue #10](https://github.com/ModaOperandi/agora/issues/10): GraphQL |1. <br>2. | [Ryan](https://github.com/rlmartin)
