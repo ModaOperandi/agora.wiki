@@ -2,6 +2,7 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
+|2021-01-14 11:30:00 EST|1. Proxy discussion ([#64](https://github.com/ModaOperandi/agora/pull/64))|1. | [Brian](https://github.com/bjmiller)?
 |2021-01-07 11:30:00 EST|1. Let's clean up the Github repo<br>2. Progress on Image Server<br>3. Proxy Server expectations?|1. | [Brian](https://github.com/bjmiller)?
 |2020-12-10 11:30:00 EST|1. User-api Reorg |1. Liana <br>2. | [Ruxy](https://github.com/ruxy)
 |2020-10-07 11:30:00 EST|1.[Issue #60](https://github.com/ModaOperandi/agora/issues/60): Revisit image resizing reqs to evaluate opportunity to consolidate <br/>2. [Issue #61](https://github.com/ModaOperandi/agora/issues/61) Logging flow |1. <br>2. | [Ruxy](https://github.com/ruxy)
