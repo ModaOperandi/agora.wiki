@@ -2,6 +2,8 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
+
+|2022-02-10 11:00:00 EST|1. Revisiting our radar | 
 |2021-11-04 11:00:00 EST|1. Spec & Apibuilder | 
 |2021-01-28 11:30:00 EST|1. GraphQL proposal |1. | 
 |2021-01-14 11:30:00 EST|1. Proxy discussion ([#64](https://github.com/ModaOperandi/agora/pull/64))|1. | [Brian](https://github.com/bjmiller)?
