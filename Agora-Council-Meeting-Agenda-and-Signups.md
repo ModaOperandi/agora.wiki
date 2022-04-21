@@ -2,7 +2,7 @@ Please add a link to your Github username if you would like to attend a given Co
 
 |Date|Agenda|Signups|Organizer|
 |----|------|-------|---------|
-|2022-28-04|1. The next attempt at upgrading our rails app | 1.[Noah Schechter](https://github.com/noahschechter) |[Noah Schechter](https://github.com/noahschechter)
+|2022-05-05|1. The next attempt at upgrading our rails app | 1.[Noah Schechter](https://github.com/noahschechter) |[Noah Schechter](https://github.com/noahschechter)
 |2022-03-03 11:00:00 EST|1. Revisiting our radar<br>2. Brainstorm how to protect antechamber from bots | 1. |[Ruxy](https://github.com/ruxy)
 |2021-11-04 11:00:00 EST|1. Spec & Apibuilder | 1. |[Ruxy](https://github.com/ruxy)
 |2021-01-28 11:30:00 EST|1. GraphQL proposal |1. |[Ruxy](https://github.com/ruxy)
